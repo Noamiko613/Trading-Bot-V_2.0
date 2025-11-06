@@ -1,0 +1,122 @@
+{
+  "trading_settings": {
+    "auto_train_ml": true,
+    "min_trades_for_ml": 50,
+    "operating_mode": "hybrid",
+    "moderation_mode": "balanced",
+    "trading_mode": "balanced"
+  },
+  "notes": "Paper trading is controlled by TRADE_LIVE environment variable in .env file. Set TRADE_LIVE=0 for paper trading, TRADE_LIVE=1 for live trading.",
+  "symbols": [
+    {
+      "symbol": "BTC-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "30min", "1h", "4h"],
+      "risk_per_trade_pct": 0.25,
+      "max_concurrent_trades": 3,
+      "custom_settings": {
+        "confidence_threshold": 58,
+        "volume_threshold": 0.75
+      }
+    },
+    {
+      "symbol": "ETH-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "30min", "1h", "4h"],
+      "risk_per_trade_pct": 0.22,
+      "max_concurrent_trades": 3,
+      "custom_settings": {
+        "confidence_threshold": 60,
+        "volume_threshold": 0.8
+      }
+    },
+    {
+      "symbol": "BNB-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "1h", "4h"],
+      "risk_per_trade_pct": 0.18,
+      "max_concurrent_trades": 2,
+      "custom_settings": {
+        "confidence_threshold": 63,
+        "volume_threshold": 0.85
+      }
+    },
+    {
+      "symbol": "SOL-USDT",
+      "enabled": true,
+      "timeframes": ["5min", "15min", "1h", "2h"],
+      "risk_per_trade_pct": 0.20,
+      "max_concurrent_trades": 2,
+      "custom_settings": {
+        "confidence_threshold": 66,
+        "volume_threshold": 0.8
+      }
+    },
+    {
+      "symbol": "ADA-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "1h", "4h"],
+      "risk_per_trade_pct": 0.15,
+      "max_concurrent_trades": 2,
+      "custom_settings": {
+        "confidence_threshold": 65,
+        "volume_threshold": 0.78
+      }
+    },
+    {
+      "symbol": "XRP-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "1h"],
+      "risk_per_trade_pct": 0.14,
+      "max_concurrent_trades": 2,
+      "custom_settings": {
+        "confidence_threshold": 70,
+        "volume_threshold": 0.82
+      }
+    },
+    {
+      "symbol": "PEPE-USDT",
+      "enabled": true,
+      "timeframes": ["5min", "15min", "30min"],
+      "risk_per_trade_pct": 0.12,
+      "max_concurrent_trades": 3,
+      "custom_settings": {
+        "confidence_threshold": 68,
+        "volume_threshold": 0.85
+      }
+    },
+    {
+      "symbol": "DOGE-USDT",
+      "enabled": true,
+      "timeframes": ["5min", "15min", "1h", "2h"],
+      "risk_per_trade_pct": 0.25,
+      "max_concurrent_trades": 4,
+      "custom_settings": {
+        "confidence_threshold": 55,
+        "volume_threshold": 0.78
+      }
+    },
+    {
+      "symbol": "AVAX-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "30min", "1h", "2h"],
+      "risk_per_trade_pct": 0.3,
+      "max_concurrent_trades": 2,
+      "custom_settings": {
+        "confidence_threshold": 63,
+        "volume_threshold": 0.8
+      }
+    },
+    {
+      "symbol": "OP-USDT",
+      "enabled": true,
+      "timeframes": ["15min", "30min", "1h", "2h"],
+      "risk_per_trade_pct": 0.28,
+      "max_concurrent_trades": 2,
+      "custom_settings": {
+        "confidence_threshold": 64,
+        "volume_threshold": 0.8
+      }
+    }
+  ]
+}
